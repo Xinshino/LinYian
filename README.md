@@ -29,5 +29,5 @@ Milanote 看板「餅乾(林焰 La CuCaracha) 事件說明」的靜態 HTML 復�
 
 ## 注意事項
 
-- 看板內容為未經證實的指控與相關截圖整理，僅供存檔備份，請勿視為已證實的事實
+- 此看板有未成年性騷擾相關圖片證據, 請注意
 - 原始看板：https://app.milanote.com/1Wr3SO1cXy9F1W/la-cucaracha?p=JjRG9Hx4edr
